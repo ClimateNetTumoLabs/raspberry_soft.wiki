@@ -1,4 +1,4 @@
-# Setting Up and Running Lambda Function to Write Data to AWS RDS
+# Creating zip file with lambda function
 
 ## [Folder](https://github.com/ClimateNetTumoLabs/Hovo/tree/main/IoT/LambdaFunction)
 
