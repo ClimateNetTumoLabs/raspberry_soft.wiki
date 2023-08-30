@@ -1,7 +1,5 @@
 # Setting Up and Running Lambda Function to Write Data to AWS RDS
 
-## This README file provides instructions on setting up and running a Lambda function that receives messages from AWS IoT Core and writes them to an RDS database. You will need to prepare configuration data beforehand and follow the steps outlined below.
-
 ## [Folder](https://github.com/ClimateNetTumoLabs/Hovo/tree/main/IoT/LambdaFunction)
 
 ## Folder Contents
