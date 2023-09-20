@@ -5,5 +5,6 @@
 
 
 # Connecting a Private RDS to EC2
-### - Creating and Setting Up an EC2 Instance
 ### - Creating an RDS with a Connection to EC2
+### - Setting Up an EC2 Instance for connection to EC2
+
