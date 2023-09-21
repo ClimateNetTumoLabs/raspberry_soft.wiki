@@ -27,5 +27,3 @@ For createing IoT Core Thing in AWS follow this steps:
 7. Download certificate, pem keys and endpoint and click Done.
 
     ![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/717abeb1-fbd7-445a-b1ed-02a7002d1911)
-
-
