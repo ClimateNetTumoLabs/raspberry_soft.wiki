@@ -1,24 +1,31 @@
 For createing IoT Core Thing in AWS follow this steps:
 
-1. ### Go to **AWS IoT** -> **All devices** -> **Things** and click **Create things**.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/612f1327-996c-406b-a95b-b8e6dd964d99)
+1. Go to **AWS IoT** -> **All devices** -> **Things** and click **Create things**.
 
-2. ### Click **Create single thing** and **Next**.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/a71f0e3f-8c09-4d0f-bfcb-7f374cc8d306)
+    ![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/6a3a043d-7dec-4d0a-9cfd-f8365b021100)
 
-3. ### Enter name for your thing, choose or create thing type. Click **Next**.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/272f1bd9-6cb5-4199-b6b1-44ab807e3a62)
+2. Choose **Create single thing** and click **Next**.
 
-4. ### Click Auto-generate and click **Next**.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/3e856b60-f747-473d-9682-1bcb72d58b53)
+3. Enter name for your thing and click **Next**.
 
-5. ### Create polycy or choose existing and go to point 7
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/7733eacd-aabe-411e-ab52-3c998cd4e479)
+    ![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/7647c9d8-91ef-46cb-950c-d2a4abb71db7)
 
-6. ### Type name for your policy and choose * for **Policy action** and **Policy resource**
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/58301c5a-20cc-4a98-af5a-b4ddbd5d7ea4)
+4. Choose **Auto-generate** and click **Next**.
 
-7. ### Download certificate, pem keys and endpoint and click Done.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/1d26f3ed-92ad-434f-9162-35e02f2b4568)
+5. If you have an existing policy, choose it and proceed to point 7. Otherwise, click **Create policy** and follow the next steps.
+
+    ![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/c5efad49-1db4-4f4d-9204-c455a64dc1c8)
+
+6. 1 -> Type name for your policy
+
+   2 -> Choose * for `Policy action` and `Policy resource`
+
+   3 -> Click **Next**
+
+    ![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/14f3e48f-a2e7-4cdc-95e4-8e86fd28581f)
+
+7. Download certificate, pem keys and endpoint and click Done.
+
+    ![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/717abeb1-fbd7-445a-b1ed-02a7002d1911)
 
 
