@@ -1,4 +1,4 @@
-# [Home](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki)
+# Home
 
 # IoT Thing & Lambda Function
  - [Creating IoT Core Thing](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-IoT-Core-Thing)
