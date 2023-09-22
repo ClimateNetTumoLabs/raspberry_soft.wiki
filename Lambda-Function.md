@@ -24,7 +24,9 @@
     db_name = "your_database_name"
     ```
 
-2. **Create and Package the Lambda Function**
+2. If your Python version is not 3.10, please update it in the install.sh script.
+
+3. **Create and Package the Lambda Function**
 
     Run the `install.sh` script to create a zip file ready for upload to AWS Lambda:
     
