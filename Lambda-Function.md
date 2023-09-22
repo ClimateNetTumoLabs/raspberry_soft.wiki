@@ -1,6 +1,6 @@
 # Creating zip file with lambda function
 
-## [Folder](https://github.com/ClimateNetTumoLabs/Hovo/tree/main/IoT/LambdaFunction)
+### [Folder](https://github.com/ClimateNetTumoLabs/Hovo/tree/main/IoT/LambdaFunction)
 
 ## Folder Contents
 
@@ -39,10 +39,9 @@
 # Creating lambda function in aws
 
 1. Go to **AWS Lambda** -> **Functions** and click **Create function**.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/bc3ab434-0f77-49be-b0ea-39211f458988)
 
 2. Write name for your function, select the latest version of python and click **Create Function**.
-![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/94ca83d1-1741-4bae-bd03-8b4066548349)
+![image](https://github.com/ClimateNetTumoLabs/raspberry_soft/assets/120245617/60e3aa32-f4b1-42cd-bc88-dd9ee8da1688)
 
 3. Click **Upload from** -> **.zip file** and choose your zip file.
 ![image](https://github.com/ClimateNetTumoLabs/Hovo/assets/120245617/15275308-0bf7-4b18-8d73-43c4491128e0)
