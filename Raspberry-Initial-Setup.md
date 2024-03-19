@@ -1,0 +1,44 @@
+# README for Raspberry Soft
+
+This README provides instructions for setting up and running your Raspberry Soft application. Please follow these steps carefully for the initial setup.
+
+## Initial Setup
+
+1. Clone the repository:
+    ```bash
+    git clone https://github.com/ClimateNetTumoLabs/raspberry_soft.git
+    cd raspberry_soft
+    ```
+
+2. Navigate to the `AllInOne` directory:
+    ```bash
+    cd AllInOne
+    ```
+
+3. Edit the `config.py` file in the `AllInOne` directory and set the correct value for `DEVICE_ID`.
+
+4. Rename `config.py.template` in `AllInOne/Data` to `config.py` and fill in the correct values.
+
+5. Copy the certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) from AWS IoT Core, which were created during the creation of the IoT Core Thing, into the `AllInOne/Data/MQTT_Sender/` directory.
+
+6. Run the installation script with sudo privilege:
+    ```bash
+    chmod +x install.sh
+    sudo ./install.sh
+    ```
+
+7. Update or add your WiFi credentials (SSID, password) in the file `/home/raspberry/scripts/InetCheckConnect.py`.
+
+8. For testing the functionality of the device, you can run the `testing.py` program. First, activate the virtual environment located in `raspberry_soft/AllInOne/venv`.
+
+    ```bash
+    source venv/bin/activate
+    python testing.py
+    ```
+
+9. After successful testing, you can start the main program, which will run continuously and start automatically on Raspberry Pi boot.
+
+    Start the service file `ProgramAutoRun`:
+    ```bash
+    sudo systemctl start ProgramAutoRun.service
+    ```
