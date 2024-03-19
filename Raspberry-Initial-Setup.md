@@ -1,5 +1,3 @@
-# Raspberry Initial Setup
-
 This README provides instructions for setting up and running your Raspberry Soft application. Please follow these steps carefully for the initial setup.
 
 ## Initial Setup
