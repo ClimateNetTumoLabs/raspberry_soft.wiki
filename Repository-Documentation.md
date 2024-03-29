@@ -1,5 +1,3 @@
-# Repository Documentation
-
 This documentation provides an overview of the structure and purpose of the repository, detailing the contents of each directory and their roles within the project.
 
 ## AllInOne
