@@ -1,3 +1,11 @@
+# Repository Documentation
+  - [Repository Documentation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Repository-Documentation)
+
+
+# Raspberry Pi
+  - [Raspberry Initial Setup](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Raspberry-Initial-Setup)
+
+
 # IoT Thing & Lambda Function
  - [Creating IoT Core Thing](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-IoT-Core-Thing)
  - [Creating Lambda Function](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Lambda-Function)
