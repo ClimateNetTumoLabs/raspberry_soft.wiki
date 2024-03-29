@@ -3,9 +3,6 @@
 
 # Repository Documentation
   - [Repository Documentation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Repository-Documentation)
-
-
-# Raspberry Pi
   - [Raspberry Initial Setup](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Raspberry-Initial-Setup)
 
 
