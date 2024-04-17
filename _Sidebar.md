@@ -15,3 +15,7 @@
 # Connecting a Private RDS to EC2
  - [Creating an RDS with a Connection to EC2](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-an-RDS-with-a-Connection-to-EC2)
  - [Setting Up an EC2 Instance for connection to EC2](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-Up-an-EC2-Instance-for-connection-to-EC2)
+
+# Setting Up and Managing AWS Systems Manager on Raspberry Pi
+ - [Creating AWS Systems Manager Activation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-AWS-Systems-Manager-Activation)
+ - [Setting up the AWS Systems Manager Agent on a Raspberry Pi](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
