@@ -26,7 +26,7 @@ This README provides instructions for setting up and running your Raspberry Soft
 
 5. Copy the certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) from AWS IoT Core, which were created during the creation of the IoT Core Thing, into the `raspberry_soft/app/data/certificates/` directory.
    ```bash
-   scp -r <folder_path>/certificates/  <username>@<IP>:<path_to_location>
+   scp -r <folder_path>/certificates/  <username>@<IP>:raspberry_soft/app/data/certificates/
    ```
 
 6. Run the installation script in raspberry_soft with sudo privilege:
