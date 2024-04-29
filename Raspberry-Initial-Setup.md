@@ -20,7 +20,9 @@ This README provides instructions for setting up and running your Raspberry Soft
     ```
 
 4. Rename `.env_template` in `raspberry_soft/app` to `.env` and fill in the correct values and set the correct value for `DEVICE_ID`.
-   ``` mv .env_template .env```
+   ```bash 
+   mv .env_template .env
+   ```
 
 5. Copy the certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) from AWS IoT Core, which were created during the creation of the IoT Core Thing, into the `raspberry_soft/app/data/certificates/` directory.
 
