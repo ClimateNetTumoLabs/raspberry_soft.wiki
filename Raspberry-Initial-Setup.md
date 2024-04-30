@@ -30,7 +30,7 @@ This README provides instructions for setting up and running your Raspberry Soft
    You can copy the certificates folder from the corresponding machine into the `raspberry_soft/app/data/certificates/` directory using the 
    command.
    ```bash
-   scp -r <folder_path>/certificates/  <username>@<IP>:raspberry_soft/app/data/certificates/
+   scp -r <folder_path>/certificates/  <username>@<IP>:home/workspace/raspberry_soft/app/data/certificates/
    ```
 
 6. Run the installation script in raspberry_soft with sudo privilege:
