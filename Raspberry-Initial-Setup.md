@@ -36,7 +36,7 @@ This README provides instructions for setting up and running your Raspberry Soft
 6. Run the installation script in raspberry_soft with sudo privilege :
 
     ```bash
-    cd raspberry_soft
+    cd ..
     chmod +x install.sh
     sudo ./install.sh
     ```
