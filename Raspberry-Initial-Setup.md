@@ -1,6 +1,10 @@
 This README provides instructions for setting up and running your Raspberry Soft application. Please follow these steps carefully for the initial setup.
 
 ## Initial Setup
+```bash 
+sudo apt update
+sudo apt install vim
+```
 
 1. Create a workspace directory in `/home/raspberry/`:
     ```bash
