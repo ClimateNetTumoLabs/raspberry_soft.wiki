@@ -49,14 +49,14 @@ Select `Finish` and DO NOT reboot.
 9. Update or add your WiFi credentials (SSID, password) in the file `raspberry_soft/ServiceFiles/InternetCheckConnect/inet_check_connect.py`.
 ```bash
 cd ..
-vim ServiceFiles/InternetCheckConnect/InetCheckConnect.service
+vim ServiceFiles/InternetCheckConnect/inet_check_connect.py
 ```
 
 
 10. The certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) were created during the creation of the IoT Core 
    Thing in the AWS IoT Core.
 
-   You can copy the certificates folder from the corresponding machine into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory using the 
+   You can copy the certificates folder from your local machine into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory using the 
    command.
    ```bash
    scp -r <folder_path>/certificates/  <username>@<IP>:/home/raspberry/workspace/raspberry_soft/app/data/
