@@ -84,5 +84,6 @@ This README provides instructions for setting up and running your Raspberry Soft
 
     Start the service file `ProgramAutoRun`:
     ```bash
+    sudo systemctl enable ProgramAutoRun.service
     sudo systemctl start ProgramAutoRun.service
     ```
