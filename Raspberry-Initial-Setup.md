@@ -54,11 +54,9 @@ This README provides instructions for setting up and running your Raspberry Soft
    ```
 
 
-10. The certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) were created during the creation of the IoT Core 
-   Thing in the AWS IoT Core.
+10. The certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) were created during the creation of the IoT Core Thing in the AWS IoT Core.
 
-   You can copy the certificates folder from your local machine into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory using the 
-   command.
+   You can copy the certificates folder from your local machine into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory using the command.
    ```bash
    scp -r <folder_path>/certificates/  <username>@<IP>:/home/raspberry/workspace/raspberry_soft/app/data/
    ```
