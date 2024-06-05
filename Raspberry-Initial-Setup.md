@@ -10,7 +10,7 @@ This README provides instructions for setting up and running your Raspberry Soft
    ```bash
    sudo vim /boot/config.txt
    ```
-And add `dtoverlay=pi3-miniuart-bt` in the end of file.
+   And add `dtoverlay=pi3-miniuart-bt` in the end of file.
 
 3. Enable serial port in raspberry pi config.
    ```bash
