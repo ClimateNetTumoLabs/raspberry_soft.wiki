@@ -61,7 +61,7 @@ This README provides instructions for setting up and running your Raspberry Soft
    scp -r <folder_path>/certificates/  <username>@<IP>:/home/raspberry/workspace/raspberry_soft/app/data/
    ```
 
-11. Run the installation script in raspberry_soft with sudo privilege :
+11. Run the installation script not from ssh connection in raspberry_soft with sudo privilege :
 
     ```bash
     cd ..
