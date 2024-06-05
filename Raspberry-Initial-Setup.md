@@ -11,6 +11,7 @@ sudo apt install vim
 sudo vim /boot/config.txt
 ```
 And add `dtoverlay=pi3-miniuart-bt` in the end of file.
+
 3. Enable serial port in raspberry pi config.
 ```bash
 sudo raspi-config
