@@ -2,26 +2,26 @@ This README provides instructions for setting up and running your Raspberry Soft
 
 ## Initial Setup
 1. Install vim in your raspberry pi
-```bash 
-sudo apt update
-sudo apt install vim
-```
+   ```bash 
+   sudo apt update
+   sudo apt install vim
+   ```
 2. Enter the `/boot/config.txt`.
-```bash
-sudo vim /boot/config.txt
-```
+   ```bash
+   sudo vim /boot/config.txt
+   ```
 And add `dtoverlay=pi3-miniuart-bt` in the end of file.
 
 3. Enable serial port in raspberry pi config.
-```bash
-sudo raspi-config
-```
-Select `Interface options`, `Serial Port`
-* Would you like a login shell to be accessible over serial?
-Select `No`
-*  Would you like the serial port hardware to be enabled? 
-Select `Yes`
-Select `Finish` and DO NOT reboot.
+   ```bash
+   sudo raspi-config
+   ```
+   Select `Interface options`, `Serial Port`
+   * Would you like a login shell to be accessible over serial?
+   Select `No`
+   *  Would you like the serial port hardware to be enabled? 
+   Select `Yes`
+   Select `Finish` and DO NOT reboot.
 
 4. Create a workspace directory in `/home/raspberry/`:
     ```bash
@@ -43,14 +43,15 @@ Select `Finish` and DO NOT reboot.
 7. Rename `.env_template` in `raspberry_soft/app` to `.env` and fill in the correct values and set the correct value for `DEVICE_ID`.
    ```bash 
    mv .env_template .env
+   vim .env
    ```
 8. Change mqtt topic in `config.py`.
 
 9. Update or add your WiFi credentials (SSID, password) in the file `raspberry_soft/ServiceFiles/InternetCheckConnect/inet_check_connect.py`.
-```bash
-cd ..
-vim ServiceFiles/InternetCheckConnect/inet_check_connect.py
-```
+   ```bash
+   cd ..
+   vim ServiceFiles/InternetCheckConnect/inet_check_connect.py
+   ```
 
 
 10. The certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) were created during the creation of the IoT Core 
