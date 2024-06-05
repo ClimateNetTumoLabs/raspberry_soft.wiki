@@ -20,7 +20,8 @@ This README provides instructions for setting up and running your Raspberry Soft
    * Would you like a login shell to be accessible over serial?
    Select `No`
    *  Would you like the serial port hardware to be enabled? 
-   Select `Yes`> 
+   Select `Yes`
+***
    Select `OK`, `Finish` and DO NOT reboot.
 
 4. Create a workspace directory in `/home/raspberry/`:
