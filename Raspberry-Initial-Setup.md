@@ -44,9 +44,13 @@ Select `Finish` and DO NOT reboot.
    ```bash 
    mv .env_template .env
    ```
-8. * Change mqtt topic in `config.py`.
+8. Change mqtt topic in `config.py`.
 
 9. Update or add your WiFi credentials (SSID, password) in the file `raspberry_soft/ServiceFiles/InternetCheckConnect/inet_check_connect.py`.
+```bash
+cd ..
+vim ServiceFiles/InternetCheckConnect/InetCheckConnect.service
+```
 
 
 10. The certificates (certificate.pem.crt, private.pem.key, public.pem.key, rootCA.pem) were created during the creation of the IoT Core 
