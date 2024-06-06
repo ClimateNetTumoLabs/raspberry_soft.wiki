@@ -1,5 +1,3 @@
-# Raspberry Soft Application Setup Guide
-
 Follow these steps carefully for the initial setup of your Raspberry Soft application.
 
 ## Initial Setup
