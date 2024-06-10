@@ -48,7 +48,8 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
     ```
 
 7. **Configure the environment variables:**
-   Copy `.env_template` to `.env` and update the values, including the `DEVICE_ID`.
+   Copy `.env_template` to `.env` and update the values, including the
+ `DEVICE_ID` and `MQTT_BROKER_ENDPOINT`
    ```bash 
    cp .env_template .env
    vim .env
