@@ -39,15 +39,10 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
 5. **Clone the repository:**
     ```bash
     git clone https://github.com/ClimateNetTumoLabs/raspberry_soft.git
-    cd raspberry_soft
+    cd raspberry_soft/app
     ```
 
-6. **Navigate to the `app` directory:**
-    ```bash
-    cd app
-    ```
-
-7. **Configure the environment variables:**
+6. **Configure the environment variables:**
    Copy `.env_template` to `.env` and update the values, including the
  `DEVICE_ID` and `MQTT_BROKER_ENDPOINT`
    ```bash 
@@ -55,7 +50,7 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
    vim .env
    ```
 
-8. **Update the MQTT topic in `config.py`:**
+7. **Update the MQTT topic in `config.py`:**
    ```bash
    vim config.py
    ```
@@ -64,14 +59,14 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
    - For testing purposes: `/raspberry/test`
 
 
-9. **Add your WiFi credentials:**
+8. **Add your WiFi credentials:**
    Update the SSID and password in `inet_check_connect.py`.
    ```bash
    cd ../ServiceFiles/InternetCheckConnect/
    vim inet_check_connect.py
    ```
 
-10. **Copy the AWS IoT Core certificates:**
+9. **Copy the AWS IoT Core certificates:**
     Copy the certificate files (`certificate.pem.crt`, `private.pem.key`, `public.pem.key`, `rootCA.pem`) into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory:   
 If you have not created certificates, follow this [link](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-IoT-Core-Thing)
    
@@ -79,7 +74,7 @@ If you have not created certificates, follow this [link](https://github.com/Clim
    scp -r <folder_path>/certificates/ <username>@<IP>:/home/raspberry/workspace/raspberry_soft/app/data/
    ```
 
-11. **Run the installation script:**
+10. **Run the installation script:**
     Ensure you are not connected via SSH, and run the installation script with `sudo`:
     ```bash
     cd /home/raspberry/workspace/raspberry_soft/
@@ -87,12 +82,12 @@ If you have not created certificates, follow this [link](https://github.com/Clim
     sudo ./install.sh
     ```
 
-12. **Reboot the system:**
+11. **Reboot the system:**
     ```bash
     sudo reboot
     ```
 
-13. **Test the functionality of the device:**
+12. **Test the functionality of the device:**
     Activate the virtual environment and run the `testing.py` program:
     ```bash
     cd /home/raspberry/workspace/raspberry_soft/app/
@@ -100,7 +95,7 @@ If you have not created certificates, follow this [link](https://github.com/Clim
     python testing.py
     ```
 
-14. **Start the main program:**
+13. **Start the main program:**
     Enable and start the `ProgramAutoRun` service, which will run continuously and start automatically on boot:
     ```bash
     sudo systemctl enable ProgramAutoRun.service
