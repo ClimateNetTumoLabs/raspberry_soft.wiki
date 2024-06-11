@@ -72,7 +72,7 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
    ```
 
 10. **Copy the AWS IoT Core certificates:**
-    Copy the certificate files (`certificate.pem.crt`, `private.pem.key`, `public.pem.key`, `rootCA.pem`) into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory:
+    Copy the certificate files (`certificate.pem.crt`, `private.pem.key`, `public.pem.key`, `rootCA.pem`) into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory:   
 If you have not created certificates, follow this [link](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-IoT-Core-Thing)
    
 ```bash
