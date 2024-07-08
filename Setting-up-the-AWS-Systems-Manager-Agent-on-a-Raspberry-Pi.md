@@ -55,9 +55,9 @@ AWS Systems Manager requires that your device trust AWS's server certificates. B
      ```
 
 2. **Register the Device**:
-   - Use the activation code and ID provided during the activation setup. Replace `Activation Code` and `Activation id` with the actual values. Specify the region that matches your activation.
+   - Use the activation code and ID provided during the activation setup. Replace `activation-code` and `activation-id` with the actual values. Specify the region that matches your activation.
      ```bash
-     sudo amazon-ssm-agent -register -code "Activation Code" -id "Activation id" -region "us-east-1"
+     sudo amazon-ssm-agent -register -code "activation-code" -id "activation-id" -region "us-east-1"
      ```
 
 3. **Start the Agent**:
