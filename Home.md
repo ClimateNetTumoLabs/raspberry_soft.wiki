@@ -19,4 +19,4 @@
  - [Setting up the AWS Systems Manager Agent on a Raspberry Pi](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
 
 # Run Commands in AWS Systems Manager
- - [How to Run Commands on Multiple Instances in AWS Systems Manager](link)
+ - [How to Run Commands on Multiple Instances in AWS Systems Manager](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Run-Commands-in-AWS-Systems-Manager)
