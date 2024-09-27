@@ -75,7 +75,7 @@ If you have not created certificates, follow this [link](https://github.com/Clim
    ```
 
 10. **Run the installation script:**
-    Ensure you are not connected via SSH, and run the installation script with `sudo`:
+    Run the installation script with `sudo` privilage:
     ```bash
     cd /home/raspberry/workspace/raspberry_soft/
     chmod +x install.sh
