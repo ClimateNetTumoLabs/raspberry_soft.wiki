@@ -1,27 +1,30 @@
 ## How to Run Commands on Multiple Instances in AWS Systems Manager
-AWS Systems Manager allows you to execute commands on multiple EC2 instances. Follow the steps below to run a command:
+
+AWS Systems Manager allows you to run commands on multiple EC2 instances. Follow the steps below to execute a command on selected instances:
 
 ### 1. Open AWS Systems Manager Console
-   Log in to your AWS Management Console and navigate to Systems Manager.
+Log in to your AWS Management Console and navigate to **Systems Manager**.
 
 ### 2. Access the "Run Command" Section
-   In Systems Manager, go to Node Management and click on the Run Command section.
+In Systems Manager, go to **Node Management** and select the **Run Command** option from the left-hand menu.
 
 ### 3. Initiate a New Command
-   On the top right, click the Run Command button.
+In the **Run Command** section, click the **Run Command** button located in the top-right corner.
 
 ### 4. Select Command Type
-   In the "Command document" section, choose `AWS-RunShellScript` as the type of command. This document allows you to run shell scripts on the instances.
+In the **Command document** section:
+- Choose **AWS-RunShellScript** from the list of available command types.
 
 ### 5. Enter Commands
-   In the Commands section, write the script or commands you want to execute on the selected instances.
+In the **Commands** section:
+- Write the shell script or specific commands that you want to execute on your EC2 instances.
 
 ### 6. Select Target Instances
-   Under the Target selection section, choose Select instances manually. Then, from the list of available instances, pick the ones on which you want to run the command.
+In the **Target selection** section:
+- Choose **Select instances manually**.
+- From the list of available instances, select the ones you wish to target.
 
 ### 7. Execute the Command
-   Scroll down to the bottom and click the Run button to execute the command on the selected instances.
+Scroll to the bottom of the page and click the **Run** button to execute the command on the chosen instances.
 
----
-
-This will initiate the command across the selected instances, and you can monitor the status of the execution in the Command history section.
+You can monitor the status and output of the command in the **Command history** section.
