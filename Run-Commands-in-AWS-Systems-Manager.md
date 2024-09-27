@@ -3,14 +3,14 @@
 AWS Systems Manager allows you to run commands on multiple EC2 instances. Follow the steps below to execute a command on selected instances:
 
 ### 1. Open AWS Systems Manager Console
-
-***
-Log in to your AWS Management Console and navigate to **Systems Manager**.
+> Log in to your AWS Management Console and navigate to **Systems Manager**.
 
 ### 2. Access the "Run Command" Section
-In Systems Manager, go to **Node Management** and select the **Run Command** option from the left-hand menu.
+> In Systems Manager, go to **Node Management** and select the **Run Command** option from the left-hand menu.
 
 ### 3. Initiate a New Command
+
+***
 In the **Run Command** section, click the **Run Command** button located in the top-right corner.
 
 ### 4. Select Command Type
