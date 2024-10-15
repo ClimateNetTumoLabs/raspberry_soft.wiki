@@ -63,5 +63,6 @@ AWS Systems Manager requires that your device trust AWS's server certificates. B
 3. **Start the Agent**:
    - After registration, start the service:
      ```bash
-     sudo service amazon-ssm-agent start
+     sudo systemctl enable amazon-ssm-agent.service
+     sudo systemctl start amazon-ssm-agent.service
      ```
