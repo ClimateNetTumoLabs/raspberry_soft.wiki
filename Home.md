@@ -17,6 +17,7 @@
 # Setting Up and Managing AWS Systems Manager on Raspberry Pi
  - [Creating AWS Systems Manager Activation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-AWS-Systems-Manager-Activation)
  - [Setting up the AWS Systems Manager Agent on a Raspberry Pi](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
+ - [Setting up MQTT Message to AWS SSM on a Raspberry Pi](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-MQTT-Message-to-AWS-SSM-on-a-Raspberry-Pi)
 
 # Run Commands in AWS Systems Manager
  - [How to Run Commands on Multiple Instances in AWS Systems Manager](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Run-Commands-in-AWS-Systems-Manager)
