@@ -18,7 +18,8 @@ vim ssm_controller.py
 
 
 Paste this code in the file
-```import paho.mqtt.client as mqtt
+```
+import paho.mqtt.client as mqtt
 import json
 import os
 
