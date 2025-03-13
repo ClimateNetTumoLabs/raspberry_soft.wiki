@@ -6,7 +6,7 @@ cd workspace
 mkdir ssm-status-controller
 ```
 ```bash
-cp -r certificates/ ~/workspace/ssm-status-controller/
+cp -r raspberry_soft/app/data/certificates/ ~/workspace/ssm-status-controller/
 ```
 ```bash
 pip install paho-mqtt
