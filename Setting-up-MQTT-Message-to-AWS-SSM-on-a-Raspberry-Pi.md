@@ -34,7 +34,7 @@ vim ssm_controller.py
 ```
 
 ### 5. Paste this code in the file
-```
+```python
 import paho.mqtt.client as mqtt
 import json
 import os
@@ -95,7 +95,7 @@ sudo vim /etc/systemd/system/ssm_controller.service
 
 ### 7. Paste this in the file
 
-```
+```service
 [Unit]
 Description=SSM MQTT Controller Service
 After=network.target
