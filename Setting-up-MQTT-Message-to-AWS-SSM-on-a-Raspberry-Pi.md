@@ -8,32 +8,31 @@ A simple MQTT-based controller to remotely start and stop the AWS Systems Manage
 
 
 ## Setup Instructions
-
-### 1. Create the Project Directory
+1. Create the Project Directory
 
 ```bash
 cd ~/workspace
 mkdir ssm-status-controller
 ```
-### 2. Copy the IoT Core Thing certificates into the project directory
+2. Copy the IoT Core Thing certificates into the project directory
 
 ```bash
 cp -r ~/workspace/raspberry_soft/app/data/certificates/ ~/workspace/ssm-status-controller/
 cd ~/workspace/ssm-status-controller/
 ```
-### 3. Install the `paho-mqtt`
+3. Install the `paho-mqtt`
 
 ```bash
 pip install paho-mqtt
 ```
 
-### 4. Create the Project working file
+4. Create the Project working file
 
 ```bash
 vim ssm_controller.py
 ```
 
-### 5. Paste this code in the file
+5. Paste this code in the file
 ```python
 import paho.mqtt.client as mqtt
 import json
@@ -87,13 +86,13 @@ client.connect(ENDPOINT, 8883)
 client.loop_forever()
 ```
 
-### 6. Make a service file to run the script in background
+6. Make a service file to run the script in background
 
 ```bash
 sudo vim /etc/systemd/system/ssm_controller.service
 ```
 
-### 7. Paste this in the file
+7. Paste this in the file
 
 ```service
 [Unit]
@@ -114,8 +113,22 @@ Group=raspberry
 WantedBy=multi-user.target
 ```
 
-### 8. Enable and Start the service file
+8. Enable and Start the service file
 ```bash
 sudo systemctl enable ssm_controller.service
 sudo systemctl start ssm_controller.service
 ```
+
+## Publishing a message to device
+1. Navigate to [IoT Core](https://us-east-1.console.aws.amazon.com/iot/home?region=us-east-1#/home) Service in your AWS Account
+> <img width="859" alt="Screenshot 2025-03-14 at 19 13 07" src="https://github.com/user-attachments/assets/2788a39e-7324-4ac4-b43f-3b55b61e4dce" />
+
+
+2. Go to `MQTT test client` In the Left Sidebar under Test
+> <img width="260" alt="Screenshot 2025-03-14 at 19 13 32" src="https://github.com/user-attachments/assets/3b91c4a5-ee09-4eb2-b3e1-9b19035771bd" />
+
+3. *  Go to `Publish to a topic`.
+   *  Write the `TOPIC_DEVICE` from `ssm_controller.py` if you want to publish to specific device and `TOPIC_ALL` for publishing to all devices.
+   *  Replace the default message with `start-ssm` if you want to activate the ssm agent, and `stop-ssm` to stop it.
+      
+> <img width="1015" alt="Screenshot 2025-03-14 at 19 14 18" src="https://github.com/user-attachments/assets/1234a001-b17d-4335-898d-565ce1b7b47f" />
