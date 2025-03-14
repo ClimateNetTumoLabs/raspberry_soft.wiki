@@ -8,22 +8,23 @@ A simple MQTT-based controller to remotely start and stop the AWS Systems Manage
 
 
 ## Setup Instructions
-1. Create the Project Directory
+1. Activate the virtual environment
+
+```bash
+cd ~/workspace/raspberry_soft/app/
+source venv/bin/activate
+```
+2. Create the Project Directory
 
 ```bash
 cd ~/workspace
 mkdir ssm-status-controller
 ```
-2. Copy the IoT Core Thing certificates into the project directory
+3. Copy the IoT Core Thing certificates into the project directory
 
 ```bash
 cp -r ~/workspace/raspberry_soft/app/data/certificates/ ~/workspace/ssm-status-controller/
 cd ~/workspace/ssm-status-controller/
-```
-3. Install the `paho-mqtt`
-
-```bash
-pip install paho-mqtt
 ```
 
 4. Create the Project working file
@@ -33,6 +34,9 @@ vim ssm_controller.py
 ```
 
 5. Paste this code in the file
+> [!IMPORTANT]  
+> Replace the `ENDPOINT` with your _`IoT Core endpoint`_ which you can find in [Domain Configurations](https://us-east-1.console.aws.amazon.com/iot/home?region=us-east-1#/domain-configuration-hub) and `CLIENT_ID` with device's _`Thing name`_
+
 ```python
 import paho.mqtt.client as mqtt
 import json
