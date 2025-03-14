@@ -1,30 +1,48 @@
-```bash
-cd workspace
-```
+# SSM Status Controller
+
+A simple MQTT-based controller to remotely start and stop the AWS Systems Manager (SSM) agent on your device.
+---
+
+## Prerequisites
+
+- AWS IoT Core Endpoint and certificates
+- Raspberry Pi (or a Linux-based system)
+
+
+## Setup Instructions
+
+### 1. Create the Project Directory
 
 ```bash
+cd ~/workspace
 mkdir ssm-status-controller
 ```
+### 2. Copy the IoT Core Thing certificates into the project directory
+
 ```bash
-cp -r raspberry_soft/app/data/certificates/ ~/workspace/ssm-status-controller/
+cp -r ~/workspace/raspberry_soft/app/data/certificates/ ~/workspace/ssm-status-controller/
 cd ~/workspace/ssm-status-controller/
 ```
+### 3. Install the `paho-mqtt`
+
 ```bash
 pip install paho-mqtt
 ```
+
+### 4. Create the Project working file
+
 ```bash
 vim ssm_controller.py
 ```
 
-
-Paste this code in the file
+### 5. Paste this code in the file
 ```
 import paho.mqtt.client as mqtt
 import json
 import os
 from datetime import datetime
 
-ENDPOINT = "a3xxxx-ats.iot.xxx.amazonaws.com"
+ENDPOINT = "a3xxxx-ats.iot.xxx.amazonaws.com" #Replace with your IoT Core Endpoint
 CLIENT_ID = "DeviceX"
 TOPIC_DEVICE = f"control/{CLIENT_ID}"
 TOPIC_ALL = "control/all"
@@ -71,14 +89,13 @@ client.connect(ENDPOINT, 8883)
 client.loop_forever()
 ```
 
-
-Make a service file to run the script in background
+### 6. Make a service file to run the script in background
 
 ```bash
 sudo vim /etc/systemd/system/ssm_controller.service
 ```
 
-Paste this in the file
+### 7. Paste this in the file
 
 ```
 [Unit]
@@ -99,6 +116,7 @@ Group=raspberry
 WantedBy=multi-user.target
 ```
 
+### 8. Enable and Start the service file
 ```bash
 sudo systemctl enable ssm_controller.service
 sudo systemctl start ssm_controller.service
