@@ -1,5 +1,3 @@
-# SSM Status Controller
-
 A simple MQTT-based controller to remotely start and stop the AWS Systems Manager (SSM) agent on your device.
 ---
 
