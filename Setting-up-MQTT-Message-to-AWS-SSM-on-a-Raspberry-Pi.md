@@ -41,7 +41,7 @@ import os
 from datetime import datetime
 
 ENDPOINT = "a3xxxx-ats.iot.xxx.amazonaws.com" #Replace with your IoT Core Endpoint
-CLIENT_ID = "DeviceX"
+CLIENT_ID = "xxx"                             #Replace with your IoT Core Thing name
 TOPIC_DEVICE = f"control/{CLIENT_ID}"
 TOPIC_ALL = "control/all"
 
