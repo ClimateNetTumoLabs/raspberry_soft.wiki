@@ -104,10 +104,8 @@ Description=SSM MQTT Controller Service
 After=network.target
 
 [Service]
-ExecStart=/usr/bin/python3 /home/raspberry/workspace/ssm-status-controller/ssm_controller.py
+ExecStart=/home/raspberry/workspace/raspberry_soft/app/venv/bin/python3 /home/raspberry/workspace/ssm-status-controller/ssm_controller.py
 WorkingDirectory=/home/raspberry/workspace/ssm-status-controller/
-StandardOutput=inherit
-StandardError=inherit
 Restart=always
 RestartSec=5
 User=raspberry
