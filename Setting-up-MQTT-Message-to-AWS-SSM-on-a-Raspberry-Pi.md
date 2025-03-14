@@ -22,18 +22,24 @@ Paste this code in the file
 import paho.mqtt.client as mqtt
 import json
 import os
+from datetime import datetime
 
-ENDPOINT = "a3xxxx.iot.xxxx.amazonaws.com" #your IoT Core Endpoint
-CLIENT_ID = "Thing name"
-TOPIC = "control/Thing name"
+ENDPOINT = "a3xxxx-ats.iot.xxx.amazonaws.com"
+CLIENT_ID = "DeviceX"
+TOPIC_DEVICE = f"control/{CLIENT_ID}"
+TOPIC_ALL = "control/all"
+
+def log(msg):
+    print(f"[{datetime.now()}] [{CLIENT_ID}] {msg}")
 
 def on_connect(client, userdata, flags, rc):
-    print(f"Connected with result code {rc}")
-    client.subscribe(TOPIC)
-    print(f"Subscribed to topic: {TOPIC}")
+    log(f"Connected with result code {rc}")
+    client.subscribe(TOPIC_DEVICE)
+    client.subscribe(TOPIC_ALL)
+    log(f"Subscribed to topics: {TOPIC_DEVICE}, {TOPIC_ALL}")
 
 def on_message(client, userdata, msg):
-    print(f"Message received on topic {msg.topic}: {msg.payload.decode()}")
+    log(f"Message received on topic {msg.topic}: {msg.payload.decode()}")
     
     try:
         payload = json.loads(msg.payload.decode())
@@ -41,16 +47,17 @@ def on_message(client, userdata, msg):
     except json.JSONDecodeError:
         command = msg.payload.decode()
 
-    print(f"Received command: {command}")
+    log(f"Received command: {command}")
 
     if command == "start-ssm":
-        os.system('sudo systemctl start amazon-ssm-agent')
-        print("SSM Agent started.")
+        os.system('sudo systemctl daemon-reload')
+        os.system('sudo systemctl restart amazon-ssm-agent')
+        log("SSM Agent restarted.")
     elif command == "stop-ssm":
         os.system('sudo systemctl stop amazon-ssm-agent')
-        print("SSM Agent stopped.")
+        log("SSM Agent stopped.")
     else:
-        print("Unknown command received.")
+        log("Unknown command received.")
 
 client = mqtt.Client(client_id=CLIENT_ID)
 client.tls_set(ca_certs="certificates/rootCA.pem",
@@ -84,6 +91,7 @@ WorkingDirectory=/home/raspberry/workspace/ssm-status-controller/
 StandardOutput=inherit
 StandardError=inherit
 Restart=always
+RestartSec=5
 User=raspberry
 Group=raspberry
 
