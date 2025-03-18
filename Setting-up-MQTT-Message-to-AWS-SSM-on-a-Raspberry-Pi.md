@@ -52,10 +52,8 @@ def log(msg):
     print(f"[{datetime.now()}] [{CLIENT_ID}] {msg}")
 
 def on_connect(client, userdata, flags, rc):
-    log(f"Connected with result code {rc}")
     client.subscribe(TOPIC_DEVICE)
     client.subscribe(TOPIC_ALL)
-    log(f"Subscribed to topics: {TOPIC_DEVICE}, {TOPIC_ALL}")
 
 def on_message(client, userdata, msg):
     log(f"Message received on topic {msg.topic}: {msg.payload.decode()}")
