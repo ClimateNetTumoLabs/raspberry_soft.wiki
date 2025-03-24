@@ -121,7 +121,7 @@ sudo systemctl start ssm_controller.service
 
 9. Disable the amazon agent so it won't start on boot
 ```bash
-sudo systemctl disable amazon-ssm-agent
+sudo systemctl disable amazon-ssm-agent.service
 ```
 
 ## Publishing a message to device
