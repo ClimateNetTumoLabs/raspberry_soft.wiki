@@ -119,6 +119,11 @@ sudo systemctl enable ssm_controller.service
 sudo systemctl start ssm_controller.service
 ```
 
+9. Disable the amazon agent so it won't start on boot
+```bash
+sudo systemctl disable amazon-ssm-agent
+```
+
 ## Publishing a message to device
 1. Navigate to [IoT Core](https://us-east-1.console.aws.amazon.com/iot/home?region=us-east-1#/home) Service in your AWS Account
 > <img width="859" alt="Screenshot 2025-03-14 at 19 13 07" src="https://github.com/user-attachments/assets/2788a39e-7324-4ac4-b43f-3b55b61e4dce" />
