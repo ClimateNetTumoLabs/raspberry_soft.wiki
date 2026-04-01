@@ -11,95 +11,56 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
    sudo apt update
    sudo apt install vim
    ```
-
-2. **Edit the `/boot/config.txt` file:**
-   ```bash
-   sudo vim /boot/config.txt
-   ```
-   Add the following line at the end of the file:
-   ```bash
-   dtoverlay=pi3-miniuart-bt
-   ```
-
-3. **Enable the serial port:**
-   ```bash
-   sudo raspi-config
-   ```
-   Navigate to `Interface Options`, then `Serial Port`. Configure the settings as follows:
-   - When prompted "Would you like a login shell to be accessible over serial?", select `No`.
-   - When prompted "Would you like the serial port hardware to be enabled?", select `Yes`.
-   - Select `OK` and `Finish`. **Do not reboot** at this stage.
-
-4. **Create a workspace directory:**
+2. **Create a workspace directory:**
     ```bash
     mkdir /home/raspberry/workspace
     cd /home/raspberry/workspace
     ```
 
-5. **Clone the repository:**
+3. **Clone the repository:**
     ```bash
     git clone https://github.com/ClimateNetTumoLabs/raspberry_soft.git
     cd raspberry_soft/app
     ```
-
-6. **Configure the environment variables:**
-   Copy `.env_template` to `.env` and update the values, including the
+4. **Configure the environment variables:**
+   Copy `env_template` to `.env` and update the values, including the
  `DEVICE_ID` and `MQTT_BROKER_ENDPOINT`
    ```bash 
-   cp .env_template .env
+   cp env_template .env
    vim .env
    ```
 
-7. **Update the MQTT topic in `config.py`:**
+5. **Add your Wi-Fi credentials:**
+   Update the SSID and password in `config.py`.
    ```bash
    vim config.py
    ```
-   If necessary, change the MQTT topic. The default values are:
-   - For a working device: `/raspberry/devices`
-   - For testing purposes: `/raspberry/test`
 
-
-8. **Add your WiFi credentials:**
-   Update the SSID and password in `inet_check_connect.py`.
-   ```bash
-   cd ../ServiceFiles/InternetCheckConnect/
-   vim inet_check_connect.py
-   ```
-
-9. **Copy the AWS IoT Core certificates:**
-    Copy the certificate files (`certificate.pem.crt`, `private.pem.key`, `public.pem.key`, `rootCA.pem`) into the `/home/raspberry/workspace/raspberry_soft/app/data/certificates/` directory:   
+6. **Copy the AWS IoT Core certificates from your LOCAL computer's terminal:**
+    Copy the certificate files (`certificate.pem.crt`, `private.pem.key`, `public.pem.key`, `rootCA.pem`) into the `/home/raspberry/workspace/raspberry_soft/app/data/utils/` directory:   
 If you have not created certificates, follow this [link](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-IoT-Core-Thing)
    
    ```bash
-   scp -r <folder_path>/certificates/ <username>@<IP>:/home/raspberry/workspace/raspberry_soft/app/data/
+   scp -r <folder_path>/certificates/ <username>@<IP>:/home/raspberry/workspace/raspberry_soft/app/utils/
    ```
 
-10. **Run the installation script:**
-    Run the installation script with `sudo` privilage:
-    ```bash
-    cd /home/raspberry/workspace/raspberry_soft/
-    chmod +x install.sh
-    sudo ./install.sh
-    ```
+7. **Run the installation script:**
+   Run the installation script with `sudo` privilage:
+   ```bash
+   cd /home/raspberry/workspace/raspberry_soft/
+   chmod +x install.sh
+   sudo ./install.sh
+   ```
 
-11. **Reboot the system:**
-    ```bash
-    sudo reboot
-    ```
+8. **Reboot the system:**
+   ```bash
+   sudo reboot
+   ```
 
-12. **Test the functionality of the device:**
-    Activate the virtual environment and run the `testing.py` program:
+9. **Test the functionality of the device:**
+    Combine the sensors, pcb, fully make the device, activate the virtual environment and run the `testing.py` program:
     ```bash
     cd /home/raspberry/workspace/raspberry_soft/app/
     source venv/bin/activate
     python testing.py
     ```
-
-13. **Start the main program:**
-    Enable and start the `ProgramAutoRun` service, which will run continuously and start automatically on boot:
-    ```bash
-    sudo systemctl enable ProgramAutoRun.service
-    sudo systemctl start ProgramAutoRun.service
-    ```
-
----
