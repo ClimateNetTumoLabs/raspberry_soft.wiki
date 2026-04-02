@@ -1,3 +1,6 @@
+# Raspberry Pi Imager
+ - [Configuration of the imager](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Imager-Configuration)
+
 # Repository Documentation
   - [Repository Documentation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Repository-Documentation)
   - [Raspberry Soft Application Setup Guide](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Raspberry-Soft-Application-Setup-Guide)
