@@ -1,5 +1,6 @@
 # Raspberry Pi Imager
  - [Configuration of the imager](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Imager-Configuration)
+ - [Finding the Raspberry Pi in network](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Raspberry-Scan)
 
 # Repository Documentation
   - [Repository Documentation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Repository-Documentation)
