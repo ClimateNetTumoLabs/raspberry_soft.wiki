@@ -2,9 +2,9 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
 
 ## Initial Setup
 
-**Important:**
-- Ensure that the username for your Raspberry Pi is set to `raspberry`.
-- The last tested and stable version for this application is Raspberry Pi OS (Legacy, 32-bit) Debian Bullseye. You can download it from [this link](https://downloads.raspberrypi.com/raspios_oldstable_armhf/images/raspios_oldstable_armhf-2024-03-12/).
+> [!NOTE]
+> Make sure you've already configured the [initial setup](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Imager-Configuration).  
+> This guide assumes that Raspberry PI's username is set to `raspberry`, if you've set a custom username and hostname, make sure to use those.
 
 1. **Install `vim` on your Raspberry Pi:**
    ```bash 
@@ -23,8 +23,7 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
     cd raspberry_soft/app
     ```
 4. **Configure the environment variables:**
-   Copy `env_template` to `.env` and update the values, including the
- `DEVICE_ID` and `MQTT_BROKER_ENDPOINT`
+   Copy `env_template` to `.env` and update the values, including the `DEVICE_ID`, `MQTT_TOPIC` and `MQTT_BROKER_ENDPOINT`
    ```bash 
    cp env_template .env
    vim .env
@@ -36,7 +35,9 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
    vim config.py
    ```
 
-6. **Copy the AWS IoT Core certificates from your LOCAL computer's terminal:**
+> [!IMPORTANT]
+> Next step should be done in your LOCAL computer's terminal.
+6. **Copy the AWS IoT Core certificates from your LOCAL computer to Raspberry Pi:**  
     Copy the certificate files (`certificate.pem.crt`, `private.pem.key`, `public.pem.key`, `rootCA.pem`) into the `/home/raspberry/workspace/raspberry_soft/app/data/utils/` directory:   
 If you have not created certificates, follow this [link](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Creating-IoT-Core-Thing)
    
@@ -56,8 +57,11 @@ If you have not created certificates, follow this [link](https://github.com/Clim
    ```bash
    sudo reboot
    ```
-
-9. **Test the functionality of the device:**
+9. **Wait for a minute and ssh into Raspberry Pi again:**
+   ```bash
+   ssh <username>@<IP Address>
+   ```
+10. **Test the functionality of the device:**
     Combine the sensors, pcb, fully make the device, activate the virtual environment and run the `testing.py` program:
     ```bash
     cd /home/raspberry/workspace/raspberry_soft/app/
