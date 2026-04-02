@@ -1,4 +1,4 @@
-For createing IoT Core Thing in AWS follow this steps:
+For creating IoT Core Thing in AWS follow this steps:
 
 1. Go to **AWS IoT** -> **All devices** -> **Things** and click **Create things**.
 
