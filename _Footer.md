@@ -1,1 +1,1 @@
-After this guide, if you want to install AWS SSM on your device, navigate [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki)
+After this guide, if you want to install AWS SSM on your device, navigate [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
