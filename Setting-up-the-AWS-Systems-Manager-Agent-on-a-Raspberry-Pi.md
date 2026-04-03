@@ -65,3 +65,6 @@ AWS Systems Manager requires that your device trust AWS's server certificates. B
      ```bash
      sudo service amazon-ssm-agent start
      ```
+
+---
+### If you want to use the system that triggers SSM anytime you need, and not always be online, navigate [here](https://github.com/ClimateNetTumoLabs/ssm_status_controller/wiki/Installation-of-this-repository)
