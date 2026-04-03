@@ -68,3 +68,6 @@ If you have not created certificates, follow this [link](https://github.com/Clim
     source venv/bin/activate
     python testing.py
     ```
+
+---
+### After this guide, if you want to install AWS SSM on your device, navigate [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
