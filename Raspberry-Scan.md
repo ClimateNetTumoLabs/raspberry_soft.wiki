@@ -43,4 +43,4 @@ But if you have, copy the IP address and run the command:
 ssh <username>@<IP address>
 ```
 
-Congratulations, now you are connected to Raspberry Pi. It's time to set up the app. Instructions are here.
+Congratulations, now you are connected to Raspberry Pi. It's time to set up the app. Instructions are [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Raspberry-Soft-Application-Setup-Guide)
