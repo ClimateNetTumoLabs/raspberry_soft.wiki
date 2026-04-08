@@ -25,3 +25,7 @@ After downloading, follow the on-screen instructions to complete the setup.
 Congratulations, you configured Imager in your Raspberry Pi.
 
 If you’re getting any difficulties use the [official documentation](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system).
+
+---
+Now let's find your Raspberry Pi's IP address with this [documentation](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Raspberry-Scan)
+
