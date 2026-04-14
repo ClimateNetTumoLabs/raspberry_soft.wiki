@@ -70,4 +70,9 @@ If you have not created certificates, follow this [link](https://github.com/Clim
     ```
 
 ---
+
+> [!NOTE]
+> To get the uv values from API, Change coordinates to corresponding ones in `/home/raspberry/workspace/raspberry_soft/app/sensors/ltr390.py `
+>
+---
 ### After this guide, if you want to install AWS SSM on your device, navigate [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
