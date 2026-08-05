@@ -29,6 +29,8 @@ Follow these steps carefully for the initial setup of your Raspberry Soft applic
    vim .env
    ```
 
+   Also set `MQTT_ACK_TOPIC`. This is how the device knows its data actually made it into the database, instead of just trusting that sending it worked. You get this value from whoever generated your device's certificates — it's issued together with them, specifically for this device.
+
 5. **Add your Wi-Fi credentials:**
    Update the SSID and password in `config.py`.
    ```bash
@@ -72,7 +74,7 @@ If you have not created certificates, follow this [link](https://github.com/Clim
 ---
 
 > [!NOTE]
-> To get the uv values from API, Change coordinates to corresponding ones in `/home/raspberry/workspace/raspberry_soft/app/sensors/ltr390.py `
+> To get UV values from the API, set `LATITUDE` and `LONGITUDE` in `.env` to your station's coordinates. Leaving them blank just means UV is reported as unavailable.
 >
 ---
 ### After this guide, if you want to install AWS SSM on your device, navigate [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
