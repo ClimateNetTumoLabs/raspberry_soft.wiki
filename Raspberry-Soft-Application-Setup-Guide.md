@@ -76,5 +76,10 @@ If you have not created certificates, follow this [link](https://github.com/Clim
 > [!NOTE]
 > To get UV values from the API, set `LATITUDE` and `LONGITUDE` in `.env` to your station's coordinates. Leaving them blank just means UV is reported as unavailable.
 >
+
+> [!important]
+> Stations should run the tag, not the branch, with this command
+`git fetch --tags && git checkout v1.0.0`
+>
 ---
 ### After this guide, if you want to install AWS SSM on your device, navigate [here](https://github.com/ClimateNetTumoLabs/raspberry_soft/wiki/Setting-up-the-AWS-Systems-Manager-Agent-on-a-Raspberry-Pi)
