@@ -34,13 +34,25 @@ AWS Systems Manager requires that your device trust AWS's server certificates. B
      cd /tmp/ssm/
      ```
 
-2. **Download the Agent**:
-   - Download the AWS Systems Manager Agent suitable for Debian on ARM architecture:
+2. **Check the System Architecture**:
+   - Find out whether your Raspberry Pi OS is 32-bit or 64-bit:
+     ```bash
+     dpkg --print-architecture
+     ```
+   - `armhf` means 32-bit, and `arm64` means 64-bit.
+
+3. **Download the Agent**:
+   - Run **only the command that matches your architecture**.
+   - **32-bit (`armhf`)**:
      ```bash
      wget https://s3.eu-west-1.amazonaws.com/amazon-ssm-eu-west-1/latest/debian_arm/amazon-ssm-agent.deb
      ```
+   - **64-bit (`arm64`)**:
+     ```bash
+     wget https://s3.eu-west-1.amazonaws.com/amazon-ssm-eu-west-1/latest/debian_arm64/amazon-ssm-agent.deb
+     ```
 
-3. **Install the Agent**:
+4. **Install the Agent**:
    - Install the downloaded package using `dpkg`:
      ```bash
      sudo dpkg -i amazon-ssm-agent.deb
@@ -65,6 +77,5 @@ AWS Systems Manager requires that your device trust AWS's server certificates. B
      ```bash
      sudo service amazon-ssm-agent start
      ```
-
 ---
 ### If you want to use the system that triggers SSM anytime you need, and not always be online, navigate [here](https://github.com/ClimateNetTumoLabs/ssm_status_controller/wiki/Installation-of-this-repository)
